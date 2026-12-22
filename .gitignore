@@ -1,0 +1,13 @@
+# Publish only what the site uses: index.html, the 7 videos it plays, favicons.
+*
+!.gitignore
+!index.html
+!favicon/
+!favicon/**
+!work-book-of-ra-social.mp4
+!work-lucky-leprechaun.mp4
+!work-lucky-pharaoh.mp4
+!work-magic-clovers.mp4
+!work-olympus.mp4
+!work-supercharged.mp4
+!work-vulcan-pounds.mp4
